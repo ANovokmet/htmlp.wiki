@@ -1,7 +1,9 @@
 Welcome to the htmlp wiki!
 
 Variables
-`<identifier name="x"></identifier>`
+```
+<identifier name="x"></identifier>
+```
 
 Literals
 `<literal value="2"></literal>`
