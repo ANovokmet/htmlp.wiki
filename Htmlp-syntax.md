@@ -1,23 +1,22 @@
 Welcome to the htmlp wiki!
 
-# Htmlp syntax quickstart
 
-## Variables
+### Variables
 ```
 <identifier name="x"></identifier>
 ```
 
-## Literals
+### Literals
 ```
 <literal value="2"></literal>
 ```
 
-## Declaration
+### Declaration
 ```
 <declare name="x"></declare>
 ```
 
-## Assignment
+### Assignment
 ```
 <assign>
     <identifier name="x"></identifier>
@@ -25,7 +24,7 @@ Welcome to the htmlp wiki!
 </assign>
 ```
 
-## Operations
+### Operations
 ```
 <operation type="+">
     <literal value="2"></literal>
@@ -33,7 +32,7 @@ Welcome to the htmlp wiki!
 </operation>
 ```
 
-## Conditionals
+### Conditionals
 ```
 <if>
     <operation class="test" type="==">
@@ -49,7 +48,7 @@ Welcome to the htmlp wiki!
 </if>
 ```
 
-## Loops
+### Loops
 ```
 <loop>
     <assign class="step">
@@ -72,13 +71,17 @@ Welcome to the htmlp wiki!
 </loop>
 ```
 
-## Functions
+### Functions
 ```
-<function name="hello">
-    <identifier class="parameter" name="name"></identifier>
+<function name="add">
+    <identifier class="parameter" name="a"></identifier>
+    <identifier class="parameter" name="b"></identifier>
     <div class="body">
         <return>
-            <identifier name="name"></identifier>
+            <operation type="+">
+                <identifier name="a"></identifier>
+                <identifier name="b"></identifier>
+            </operation>
         </return>
     </div>
 </function>
